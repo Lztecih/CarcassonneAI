@@ -17,3 +17,7 @@ The functions expect a KV namespace bound as `GAMES` and a secret named `GAMES_T
 ## Notes
 
 Unofficial fan project. Carcassonne is a trademark of Hans im Glück Verlags-GmbH. The tile drawings are original.
+
+## License
+
+MIT. See `LICENSE`. The licence covers the code, the network weights and the tile drawings in this repository, not the Carcassonne name.
