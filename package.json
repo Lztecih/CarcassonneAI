@@ -1,0 +1,17 @@
+{
+  "name": "carcassonne-ai",
+  "version": "1.0.0",
+  "description": "A Carcassonne (base game, two players) AI: a value net and a four-move expected-value search over the tile draws.",
+  "private": true,
+  "license": "MIT",
+  "type": "commonjs",
+  "main": "src/ai/index.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node tests/run.js",
+    "play": "node src/cli.js play --seed 1",
+    "move": "node src/cli.js move --seed 1 --ply 20"
+  }
+}
