@@ -1,0 +1,9 @@
+name = "carcassonne-ai"
+pages_build_output_dir = "public"
+compatibility_date = "2026-01-01"
+
+# Game-record store used by functions/api/*.js.
+# Create one with: npx wrangler kv namespace create GAMES
+[[kv_namespaces]]
+binding = "GAMES"
+id = "<your KV namespace id>"
